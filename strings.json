@@ -206,5 +206,67 @@
 				"email": "Não envia certificados por e-mail."
 			}
 		}
+	},
+	"ui": {
+		"skip": "Ir para o conteúdo",
+		"docs": "Documentação",
+		"try": "Experimente no Playground",
+		"github": "GitHub",
+		"cases": "Seu caso",
+		"casesLabel": "Eu uso o WordPress",
+		"language": "Idioma",
+		"problem": "O problema",
+		"steps": "Em três passos",
+		"also": "Também incluso",
+		"limits": "O que ele não faz",
+		"howItWorks": "Como funciona",
+		"readDocs": "Ler a documentação",
+		"another": "Outro caso?",
+		"allCases": "Todos os casos",
+		"whatWorksWhere": "O que funciona onde",
+		"feature": "Funcionalidade",
+		"footer": "GPL-2.0 ou posterior · para WordPress {requires}+ e PHP {php}+",
+		"notFound": "Página não encontrada",
+		"yes": "Sim",
+		"no": "Não",
+		"yesNote": "Sim: {note}"
+	},
+	"hub": {
+		"hero": {
+			"title": "Todo participante recebe o seu certificado. Você fica com a sua noite.",
+			"lead": "O Events Certificates transforma a lista de quem veio em um PDF para cada pessoa, dentro do WordPress: a partir da sua própria lista, do GatherPress ou de um ingresso de WordCamp.",
+			"primary": "Experimente no navegador",
+			"secondary": "Ler a documentação",
+			"tertiary": "Baixar no GitHub"
+		},
+		"pains": {
+			"manual": {
+				"title": "Um a um, à mão",
+				"text": "Os nomes saem de uma lista, passam por uma ferramenta de design e viram PDF, uma pessoa por vez."
+			},
+			"fix": {
+				"title": "Um erro de digitação e recomeça",
+				"text": "Um nome errado é um arquivo novo para fazer, enviar e explicar."
+			},
+			"proof": {
+				"title": "Difícil provar depois",
+				"text": "Um PDF sozinho não diz que é o que você emitiu."
+			}
+		},
+		"which": {
+			"title": "Qual é o seu caso?",
+			"lead": "O plugin se adapta a onde ficam os seus eventos. Escolha o seu."
+		},
+		"common": {
+			"title": "O mesmo motor em todo lugar"
+		},
+		"compare": {
+			"title": "O que funciona onde",
+			"lead": "Fatos tirados do código, não promessas. \"Sim:\" explica uma diferença."
+		},
+		"finale": {
+			"title": "Veja com os seus próprios olhos",
+			"text": "Abra uma demonstração no navegador: nada para instalar."
+		}
 	}
 }
