@@ -1,0 +1,27 @@
+name: Publish
+
+# A push to "site" (the translation of the released version, the one the published site downloads) asks the plugin's repository to
+# rebuild the site; trunk translates the next version and is not published. DISPATCH_TOKEN is a fine-grained token with access only to
+# camaleaun/events-certificates and "Contents: read and write".
+
+on:
+  push:
+    branches: [ site ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Rebuild the site
+        env:
+          GH_TOKEN: ${{ secrets.DISPATCH_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::warning::DISPATCH_TOKEN is not set: run the Site workflow of camaleaun/events-certificates by hand."
+            exit 0
+          fi
+          gh api repos/camaleaun/events-certificates/dispatches -f event_type=translations -f "client_payload[sha]=${{ github.sha }}"

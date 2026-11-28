@@ -1,0 +1,209 @@
+{
+	"language": "Português (Brasil)",
+	"translatedFrom": "",
+	"features": {
+		"generator-events": {
+			"title": "O Gerador, com os seus eventos",
+			"text": "Cadastre um evento e as pessoas, veja o certificado real de cada uma e baixe um PDF ou um ZIP."
+		},
+		"quick-admin": {
+			"title": "Gerador rápido no painel",
+			"text": "Cole os nomes, escolha um modelo e baixe. Nada é salvo no site: sem eventos, sem registros.",
+			"claimNote": "Não guarda nada, então os certificados não têm código para conferir."
+		},
+		"public-generator": {
+			"title": "Uma página pública para os participantes",
+			"text": "Uma página no seu site em que qualquer pessoa digita o nome e baixa o próprio certificado. Roda no navegador do visitante e não salva nada.",
+			"claimNote": "Sem código nesses certificados."
+		},
+		"meetup-import": {
+			"title": "Traga a lista que você já tem",
+			"text": "Cole os nomes, envie uma exportação do Meetup ou um CSV. Marque quem compareceu; a lixeira guarda o que você remover."
+		},
+		"gatherpress-sync": {
+			"title": "Direto do GatherPress",
+			"text": "Quem confirmou presença chega como inscrito, quem fez check-in como presente, e os organizadores com a função deles. Sincronize de novo quando quiser; nunca rebaixa ninguém.",
+			"claimNote": "Testado com o GatherPress 0.37.0."
+		},
+		"self-issue": {
+			"title": "O participante emite o próprio certificado",
+			"text": "O e-mail do ingresso leva a uma etapa \"Certificado\": o participante confirma e recebe o certificado. A organização só marca quem esteve presente.",
+			"claimNote": "Precisa do CampTix, como o WordCamp.org o executa."
+		},
+		"presence-days": {
+			"title": "Presença, dia a dia",
+			"text": "Marque quem esteve presente em cada dia (ou em cada mesa do Dia do Contribuidor) pela lista de participantes; o certificado diz exatamente o que a pessoa frequentou."
+		},
+		"talk-selection": {
+			"title": "As palestras que assistiu",
+			"text": "O participante escolhe as palestras de que participou e o certificado as lista."
+		},
+		"declaration-page": {
+			"title": "Uma página de declaração",
+			"text": "Uma página extra que o participante preenche ao emitir: o certificado vira uma declaração do que ele frequentou."
+		},
+		"identification-document": {
+			"title": "Documento de identificação (CPF)",
+			"text": "Pede o documento do participante na declaração e o guarda com hash, como se faz com uma senha."
+		},
+		"authentication": {
+			"title": "Prova de que é dele",
+			"text": "Os participantes pedem o certificado com o e-mail da inscrição, e o certificado pode levar um código e um QR que qualquer pessoa confere no seu site.",
+			"claimNote": "O código, o QR e a página de conferência são opcionais e precisam de um site público."
+		},
+		"roles": {
+			"title": "Um certificado por função",
+			"text": "Participante, palestrante, organização, voluntário, patrocinador: cada um recebe o texto e o modelo que cabem, e quem tem duas funções recebe dois certificados."
+		},
+		"template-editor": {
+			"title": "Um editor de modelos feito para certificados",
+			"text": "Texto com campos e negrito, formas, SVG, imagens, QR e assinatura, grupos em linha, pilha ou grade, seleção múltipla e copiar e colar. A tela e o PDF são desenhados com a mesma marcação."
+		},
+		"starter-templates": {
+			"title": "Modelos iniciais",
+			"text": "\"Basic\" e \"Meetup WordPress\" são criados para você na primeira vez que são necessários, e restaurados em Ferramentas se você os alterar."
+		},
+		"fonts": {
+			"title": "As suas fontes",
+			"text": "As fontes da Biblioteca de fontes do WordPress, além das duas que acompanham o plugin.",
+			"claimNote": "Fontes WOFF2 (o que a Biblioteca de fontes instala do Google Fonts) não são usadas no PDF."
+		},
+		"records-not-files": {
+			"title": "Registros, não arquivos",
+			"text": "Nenhum PDF é guardado: cada certificado é um registro desenhado de novo a cada vez. Corrija um nome e reemita, revogue, ou mande para a lixeira."
+		},
+		"dark-mode": {
+			"title": "Claro e escuro",
+			"text": "A página do certificado pode seguir o esquema claro ou escuro do visitante.",
+			"claimNote": "Só na tela: o PDF é sempre claro."
+		},
+		"share": {
+			"title": "Botões de compartilhar",
+			"text": "As pessoas compartilham a página do certificado com uma imagem feita para o link.",
+			"claimNote": "Precisa de um site público."
+		},
+		"multi-language": {
+			"title": "Vários idiomas",
+			"text": "Escreva um texto em cada idioma do seu site; cada certificado aparece no idioma em que foi emitido, e o visitante pode trocar."
+		},
+		"export-import-lists": {
+			"title": "Leve para outro site",
+			"text": "Exporte modelos, eventos, participantes, certificados e configurações para um arquivo e importe em outro site, ou trabalhe a partir de um CSV.",
+			"claimNote": "Desativado enquanto o GatherPress ou o CampTix estiver ativo."
+		},
+		"template-export-import": {
+			"title": "Compartilhe um modelo",
+			"text": "Exporte um modelo, com as fontes e imagens, e importe em outro site, pelo editor."
+		},
+		"abilities-cli": {
+			"title": "Para scripts e agentes de IA",
+			"text": "Habilidades do WordPress e ferramentas do WP-CLI para ler, emitir e organizar."
+		}
+	},
+	"scenarios": {
+		"standalone": {
+			"name": "Standalone",
+			"audience": "Meetups, cursos e oficinas sem plugin de eventos.",
+			"hero": {
+				"title": "Cole os nomes. Baixe os certificados.",
+				"lead": "O Events Certificates guarda os seus eventos, pessoas e presenças por conta própria: nenhum outro plugin é necessário. Traga uma exportação do Meetup ou digite os nomes, marque quem veio e entregue um PDF para cada um.",
+				"primary": "Experimente o Standalone no navegador",
+				"note": "WordPress 7.1 ou superior."
+			},
+			"pains": {
+				"list": {
+					"title": "A lista está em outra ferramenta",
+					"text": "Os nomes ficam numa planilha ou numa exportação do Meetup, e os certificados num aplicativo de design, copiados um a um."
+				},
+				"names": {
+					"title": "Erros de digitação, um a um",
+					"text": "Corrigir um nome é abrir um arquivo, editar e exportar de novo."
+				},
+				"proof": {
+					"title": "Nada prova depois",
+					"text": "Um PDF na caixa de entrada não diz que é o que você emitiu."
+				}
+			},
+			"steps": {
+				"settings": "Certificados › Configurações: defina \"Assinado por\" e a assinatura.",
+				"people": "Certificados › Eventos › Adicionar evento, depois Adicionar participantes: cole os nomes ou envie um CSV e marque que todos compareceram.",
+				"issue": "Emitir certificados, ou abra Certificados › Gerador e baixe um PDF ou um ZIP."
+			},
+			"limits": {
+				"email": "Não envia certificados por e-mail.",
+				"pdf400": "Um download de PDF comporta até 400 certificados.",
+				"nocode": "Os certificados da página pública e do Gerador rápido não têm código."
+			}
+		},
+		"gatherpress": {
+			"name": "GatherPress",
+			"audience": "Comunidades que organizam os eventos com o GatherPress.",
+			"hero": {
+				"title": "Quem confirmou e fez check-in recebe um certificado.",
+				"lead": "Os seus eventos do GatherPress já sabem quem disse sim e quem apareceu. O Events Certificates lê isso e entrega um certificado a cada pessoa, de dentro do GatherPress.",
+				"primary": "Experimente com o GatherPress no navegador",
+				"note": "Testado com o GatherPress 0.37.0."
+			},
+			"pains": {
+				"rsvp": {
+					"title": "Confirmações, mas sem certificados",
+					"text": "O GatherPress sabe quem veio, e os certificados continuam sendo feitos à mão."
+				},
+				"twice": {
+					"title": "A lista, digitada duas vezes",
+					"text": "Copiar quem fez check-in para outra ferramenta convida a erros."
+				},
+				"organizers": {
+					"title": "A organização esquecida",
+					"text": "Quem organiza e quem fala merece um certificado que diga isso."
+				}
+			},
+			"steps": {
+				"run": "Conduza o evento no GatherPress: confirmações e check-in.",
+				"sync": "Eventos › a ação \"Certificados\" na linha do evento: importar ou \"Sincronizar com o GatherPress\".",
+				"issue": "Em Participantes, \"Emitir certificados\"."
+			},
+			"limits": {
+				"events": "Os eventos são do GatherPress: este plugin não guarda eventos próprios aqui.",
+				"generator": "Sem tela do Gerador: você emite pelos Participantes.",
+				"lists": "Exportar e importar listas está desativado; um modelo ainda pode ser exportado.",
+				"email": "Não envia certificados por e-mail."
+			}
+		},
+		"wordcamp": {
+			"name": "WordCamp.org (CampTix)",
+			"audience": "Organização de WordCamps, no CampTix do WordCamp.org.",
+			"hero": {
+				"title": "O participante emite a própria declaração, com as palestras que assistiu.",
+				"lead": "A organização marca quem esteve presente, dia a dia. Cada participante abre o ingresso, confirma o que frequentou e recebe o certificado, com declaração e documento quando o evento pede. Sem planilha, sem fila na recepção.",
+				"primary": "Veja como funciona",
+				"note": "Precisa do CampTix, como o WordCamp.org o executa."
+			},
+			"pains": {
+				"many": {
+					"title": "Centenas de participantes",
+					"text": "Emitir certificado por certificado depois do evento leva dias."
+				},
+				"days": {
+					"title": "Dias e mesas",
+					"text": "As pessoas vão a um dia, ou a uma mesa do Dia do Contribuidor: o certificado precisa dizer qual."
+				},
+				"fix": {
+					"title": "Correções",
+					"text": "Um nome errado significa reemitir e recolher o antigo."
+				}
+			},
+			"steps": {
+				"setup": "Ingressos › Configuração › Certificados: quem pode emitir, os dias do evento e uma função em cada ingresso.",
+				"present": "Ingressos › Participantes: marque quem esteve presente, dia a dia.",
+				"issue": "Cada participante abre a etapa \"Certificado\" do ingresso e emite o seu."
+			},
+			"limits": {
+				"camptix": "O CampTix não está no diretório de plugins do WordPress.org; a programação vem do wc-post-types.",
+				"bulk": "A organização não emite em lote: cada participante emite o seu. Com a autoemissão desativada, ninguém emite.",
+				"lists": "Exportar e importar listas está desativado.",
+				"email": "Não envia certificados por e-mail."
+			}
+		}
+	}
+}
