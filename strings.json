@@ -229,7 +229,8 @@
 		"notFound": "Página não encontrada",
 		"yes": "Sim",
 		"no": "Não",
-		"yesNote": "Sim: {note}"
+		"yesNote": "Sim: {note}",
+		"theme": "Claro ou escuro"
 	},
 	"hub": {
 		"hero": {
