@@ -92,8 +92,9 @@
 			"claimNote": "Desativado enquanto o GatherPress ou o CampTix estiver ativo."
 		},
 		"template-export-import": {
-			"title": "Compartilhe um modelo",
-			"text": "Exporte um modelo, com as fontes e imagens, e importe em outro site, pelo editor."
+			"title": "Um modelo é um arquivo de blocos",
+			"text": "Exporte um modelo pelo editor como HTML simples com comentários de bloco, do jeito que o WordPress guarda uma página, e importe de volta ou em outro site. Versione, revise ou edite à mão.",
+			"claimNote": "As imagens precisam estar na Biblioteca de mídia do site; o que um modelo não pode ter é descartado na importação."
 		},
 		"abilities-cli": {
 			"title": "Para scripts e agentes de IA",
