@@ -230,7 +230,11 @@
 		"yes": "Sim",
 		"no": "Não",
 		"yesNote": "Sim: {note}",
-		"theme": "Claro ou escuro"
+		"theme": "Claro ou escuro",
+		"enlarged": "Imagem ampliada",
+		"close": "Fechar",
+		"previous": "Imagem anterior",
+		"next": "Próxima imagem"
 	},
 	"hub": {
 		"hero": {
