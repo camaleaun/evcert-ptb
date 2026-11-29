@@ -234,7 +234,26 @@
 		"enlarged": "Imagem ampliada",
 		"close": "Fechar",
 		"previous": "Imagem anterior",
-		"next": "Próxima imagem"
+		"next": "Próxima imagem",
+		"more": "Mais",
+		"faq": "Perguntas frequentes",
+		"changelog": "Registro de alterações",
+		"docsGroups": {
+			"Start": "Início",
+			"Guides": "Guias",
+			"Cases": "Casos",
+			"Use cases": "Casos de uso",
+			"Reference": "Referência"
+		},
+		"docsIntro": "Guias e referência do Events Certificates: eventos, geradores, modelos, verificação, exportação e importação.",
+		"notTranslated": "Esta página ainda não foi traduzida: ela é mostrada em inglês.",
+		"outdated": "Esta tradução pode estar desatualizada: a página em inglês mudou depois de ela ser escrita.",
+		"translateIt": "Traduzir esta página",
+		"editIt": "Editar esta tradução",
+		"seeEnglish": "Ver a página em inglês",
+		"viewMarkdown": "Ver como Markdown",
+		"matrixIntro": "O plugin se adapta aos plugins ativos no site. \"Ambos\" significa GatherPress e CampTix ativos juntos. Um \"Sim:\" explica uma diferença; uma nota sob um recurso é um limite.",
+		"both": "Ambos"
 	},
 	"hub": {
 		"hero": {
