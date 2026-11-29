@@ -34,7 +34,7 @@ Esta tabela é feita a partir de `docs/parity.json` no plugin: cada coisa que um
 | Mudar um elemento de um modelo (uma parte, pelo id) | `events-certificates/patch-template` |  | O jeito de um agente mudar uma parte sem enviar o design inteiro; uma pessoa edita o elemento no editor |
 | Desfazer e refazer |  | `evcert/editor-undo` | O histórico da sessão de edição: um agente escreve o design inteiro |
 | Refazer |  | `evcert/editor-redo` | O histórico da sessão de edição |
-| Adicionar um elemento | `events-certificates/update-template` | `evcert/editor-add` | Os elementos de um design são escritos inteiros; veja get-design-schema |
+| Adicionar um bloco | `events-certificates/update-template` | `evcert/editor-add` | Os elementos de um design são escritos inteiros; veja get-design-schema |
 | Adicionar: Texto | `events-certificates/update-template` | `evcert/editor-add-text` |  |
 | Adicionar: Linha | `events-certificates/update-template` | `evcert/editor-add-line` |  |
 | Adicionar: Retângulo | `events-certificates/update-template` | `evcert/editor-add-rect` |  |
