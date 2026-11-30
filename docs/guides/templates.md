@@ -1,7 +1,7 @@
 ---
 title: "Modelos e o editor"
 description: "Desenhe o visual de um certificado: blocos, cores, papéis."
-translatedFrom: 7061f339d566f5bf472e9e41fa26032c178f3482
+translatedFrom: e656fc8d960921c79d426bca8eadeaa00b9b15da
 ---
 
 Um **modelo** diz como um certificado se parece. **Certificados › Modelos** os lista; um é o **padrão** e vale para todos que não são cobertos por outro. Um site novo começa com dois: o **Básico**, o padrão, e o **Meetup**, que o Gerador rápido usa (o mesmo layout com "WordPress Meetup" na faixa). Um modelo adicionado pelo formulário (a partir do design Básico, de um design em branco ou de outro modelo) abre no editor; duplicar um pela linha dele mantém você na lista.
@@ -36,7 +36,7 @@ Um desenho é seguro: só os caminhos preenchidos são mantidos (são blocos den
 
 Um bloco **SVG** tem o tamanho em **Dimensões** (um lado vazio fica do tamanho do viewBox), um grupo **Caixa de visualização** (**Tamanho**, a largura e a altura do viewBox, e **Origem**, o Em linha e o Em bloco dela, desligada até o menu do grupo ligar) e um grupo **Conteúdo** com os caminhos. O menu de **Conteúdo** edita como código, baixa o arquivo SVG ou remove tudo. O diálogo Editar SVG tem os mesmos grupos.
 
-Um **texto** com altura (Fixa ou Preencher, não Automática) tem uma **Posição do conteúdo** em Dimensões, a matriz 3 × 3 do bloco Capa: ela põe o texto no topo, no meio ou na base da caixa dele e à esquerda, no centro ou à direita.
+Um **texto** com altura (Fixa ou Preencher, não Automática) tem uma **Posição do conteúdo**, a matriz 3 × 3 do bloco Capa (desligada em Dimensões até o menu ligar, e um botão da barra de ferramentas do texto): ela põe o texto no topo, no meio ou na base da caixa dele e à esquerda, no centro ou à direita.
 
 O ícone de um bloco na barra de ferramentas dele abre **Transformar em**: um SVG vira assinatura (e volta, com o ícone padrão), e um texto vira data de emissão (e volta).
 
