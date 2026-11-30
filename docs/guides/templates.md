@@ -1,7 +1,7 @@
 ---
 title: "Modelos e o editor"
 description: "Desenhe o visual de um certificado: blocos, cores, papéis."
-translatedFrom: e656fc8d960921c79d426bca8eadeaa00b9b15da
+translatedFrom: c9a29518b6cedd83e002abf78b550196e5b3a561
 ---
 
 Um **modelo** diz como um certificado se parece. **Certificados › Modelos** os lista; um é o **padrão** e vale para todos que não são cobertos por outro. Um site novo começa com dois: o **Básico**, o padrão, e o **Meetup**, que o Gerador rápido usa (o mesmo layout com "WordPress Meetup" na faixa). Um modelo adicionado pelo formulário (a partir do design Básico, de um design em branco ou de outro modelo) abre no editor; duplicar um pela linha dele mantém você na lista.
