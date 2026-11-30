@@ -1,7 +1,7 @@
 ---
 title: "Introdução"
 description: "O que o Events Certificates faz, o que ele precisa e onde ficam as coisas em cada caso: Standalone, GatherPress ou WordCamp.org."
-translatedFrom: 4383706188101011cb38ddc287d0aea4956b0b1e
+translatedFrom: f7862ec7806c9f3b9d6c3610f1a8ab74d5cef794
 ---
 
 O Events Certificates cria certificados de presença dentro do WordPress: você marca quem veio e cada pessoa recebe um **PDF** com o nome dela, o evento, a data e o que ela frequentou. Um certificado também pode levar um código que qualquer pessoa confere no seu site; essa parte é opcional.

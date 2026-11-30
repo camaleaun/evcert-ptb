@@ -1,7 +1,7 @@
 ---
 title: "Hooks"
 description: "Filtros e ações para mudar o que o plugin faz."
-translatedFrom: f0d46e5314064e0b432e755d9200502c5c9cca06
+translatedFrom: f7862ec7806c9f3b9d6c3610f1a8ab74d5cef794
 ---
 
 Os hooks do plugin têm o prefixo `evcert_`. Os que você mais provavelmente usará:

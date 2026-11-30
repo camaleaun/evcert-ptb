@@ -1,7 +1,7 @@
 ---
 title: "Papéis e idiomas"
 description: "Palestrante, organização, voluntário e certificados nos idiomas do site."
-translatedFrom: 4383706188101011cb38ddc287d0aea4956b0b1e
+translatedFrom: f7862ec7806c9f3b9d6c3610f1a8ab74d5cef794
 ---
 
 ## Papéis

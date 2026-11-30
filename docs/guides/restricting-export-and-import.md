@@ -1,7 +1,7 @@
 ---
 title: "Restringir a exportação e a importação"
 description: "Para administradores de rede: desligue o que leva arquivos e desenhos para dentro e para fora do plugin, sem tela nas configurações."
-translatedFrom: 4383706188101011cb38ddc287d0aea4956b0b1e
+translatedFrom: f7862ec7806c9f3b9d6c3610f1a8ab74d5cef794
 ---
 
 A Exportação e a Importação podem levar fontes, imagens e desenhos vetoriais (caminhos SVG) de um site para outro. Em uma rede (multisite do WordPress) você pode querer restringir isso por segurança. **Não há tela nas configurações** para isso: é uma constante, uma opção e filtros, para quem administra a rede.

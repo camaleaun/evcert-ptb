@@ -1,7 +1,7 @@
 ---
 title: "Bloco e shortcodes"
 description: "Coloque o gerador e as páginas de certificado nas suas páginas."
-translatedFrom: 2649d225d21ab3e6527831148b3f9c7f18fccf73
+translatedFrom: f7862ec7806c9f3b9d6c3610f1a8ab74d5cef794
 ---
 
 - **Gerador rápido** (bloco): o gerador para visitantes, em qualquer página.

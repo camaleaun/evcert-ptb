@@ -1,7 +1,7 @@
 ---
 title: "Arquivos de modelo e blocos"
 description: "Um modelo é feito de blocos: como é o arquivo de um modelo e como exportar, importar e limpar um."
-translatedFrom: d6d5756f47d0223ce1e7e9778508aa14d7f8b445
+translatedFrom: f7862ec7806c9f3b9d6c3610f1a8ab74d5cef794
 ---
 
 Um **modelo** é guardado como **blocos**, do jeito que o WordPress guarda uma página: um bloco para o certificado e, dentro dele, um bloco para cada retângulo, elipse, linha, forma, imagem, texto, QR code e parte de verificação. O que você vê na tela são esses blocos, e o painel **Lista** é a própria Visão de lista do editor de blocos.
