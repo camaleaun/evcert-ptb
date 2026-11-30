@@ -1,7 +1,7 @@
 ---
 title: "Modelos e o editor"
 description: "Desenhe o visual de um certificado: blocos, cores, papéis."
-translatedFrom: c9a29518b6cedd83e002abf78b550196e5b3a561
+translatedFrom: 786577d0309eb37f3a6b3e0fb01f0926b34f0882
 ---
 
 Um **modelo** diz como um certificado se parece. **Certificados › Modelos** os lista; um é o **padrão** e vale para todos que não são cobertos por outro. Um site novo começa com dois: o **Básico**, o padrão, e o **Meetup**, que o Gerador rápido usa (o mesmo layout com "WordPress Meetup" na faixa). Um modelo adicionado pelo formulário (a partir do design Básico, de um design em branco ou de outro modelo) abre no editor; duplicar um pela linha dele mantém você na lista.
@@ -32,7 +32,7 @@ Um **texto** é palavras, valores (etiquetas como o nome ou a data) ou os dois: 
 
 Um desenho é seguro: só os caminhos preenchidos são mantidos (são blocos dentro do SVG, listados em **Conteúdo**), e a caixa de código de **Conteúdo** aceita um SVG colado.
 
-![O grupo Conteúdo de um SVG em Editar como código: a caixa aceita um SVG colado e mantém só os caminhos preenchidos.](../../../assets/screenshots/editor-svg-code.webp)
+![O grupo Conteúdo de um SVG em Colar outro SVG: a caixa aceita um SVG colado e mantém só os caminhos preenchidos.](../../../assets/screenshots/editor-svg-code.webp)
 
 Um bloco **SVG** tem o tamanho em **Dimensões** (um lado vazio fica do tamanho do viewBox), um grupo **Caixa de visualização** (**Tamanho**, a largura e a altura do viewBox, e **Origem**, o Em linha e o Em bloco dela, desligada até o menu do grupo ligar) e um grupo **Conteúdo** com os caminhos. O menu de **Conteúdo** edita como código, baixa o arquivo SVG ou remove tudo. O diálogo Editar SVG tem os mesmos grupos.
 
