@@ -1,7 +1,7 @@
 ---
 title: "Modelos e o editor"
 description: "Desenhe o visual de um certificado: blocos, cores, papéis."
-translatedFrom: ec3ae280b3d0f4600dda6e24c2951299c44fdf0c
+translatedFrom: 7061f339d566f5bf472e9e41fa26032c178f3482
 ---
 
 Um **modelo** diz como um certificado se parece. **Certificados › Modelos** os lista; um é o **padrão** e vale para todos que não são cobertos por outro. Um site novo começa com dois: o **Básico**, o padrão, e o **Meetup**, que o Gerador rápido usa (o mesmo layout com "WordPress Meetup" na faixa). Um modelo adicionado pelo formulário (a partir do design Básico, de um design em branco ou de outro modelo) abre no editor; duplicar um pela linha dele mantém você na lista.
@@ -23,6 +23,16 @@ O editor mostra a página do certificado como você a desenha:
 - **Atalhos** do cabeçalho, como no editor de posts (as dicas mostram): <kbd>⌘Z</kbd> desfazer, <kbd>⇧⌘Z</kbd> refazer (<kbd>Ctrl Y</kbd> no Windows e no Linux), <kbd>⌘S</kbd> salvar, <kbd>⇧⌘,</kbd> as configurações e <kbd>⌃⌥O</kbd> a Lista (<kbd>Shift Alt O</kbd> no Windows e no Linux).
 
 O bloco **assinatura** desenha a assinatura das Configurações (uma imagem ou um SVG) ou a que o evento traz.
+
+Um **texto** é palavras, valores (etiquetas como o nome ou a data) ou os dois: o título do evento pode ficar entre palavras.
+
+![Um texto que mistura palavras e um valor: o título do evento entre palavras, no modo de edição.](../../../assets/screenshots/editor-text-tags.webp)
+
+![Editando um desenho: o lugar dele na página, as dimensões, a caixa de visualização e os blocos dentro dele (os caminhos).](../../../assets/screenshots/editor-inner-blocks.webp)
+
+Um desenho é seguro: só os caminhos preenchidos são mantidos (são blocos dentro do SVG, listados em **Conteúdo**), e a caixa de código de **Conteúdo** aceita um SVG colado.
+
+![O grupo Conteúdo de um SVG em Editar como código: a caixa aceita um SVG colado e mantém só os caminhos preenchidos.](../../../assets/screenshots/editor-svg-code.webp)
 
 Um bloco **SVG** tem o tamanho em **Dimensões** (um lado vazio fica do tamanho do viewBox), um grupo **Caixa de visualização** (**Tamanho**, a largura e a altura do viewBox, e **Origem**, o Em linha e o Em bloco dela, desligada até o menu do grupo ligar) e um grupo **Conteúdo** com os caminhos. O menu de **Conteúdo** edita como código, baixa o arquivo SVG ou remove tudo. O diálogo Editar SVG tem os mesmos grupos.
 
