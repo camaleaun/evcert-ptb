@@ -99,6 +99,18 @@
 		"abilities-cli": {
 			"title": "Para scripts e agentes de IA",
 			"text": "Habilidades do WordPress e ferramentas do WP-CLI para ler, emitir e organizar."
+		},
+		"drawing-inner-blocks": {
+			"title": "Desenhos que você edita como blocos",
+			"text": "Um desenho tem o lugar, o tamanho, a caixa de visualização e os caminhos dele na barra lateral, com posicionamento livre e dimensões como qualquer outro bloco do modelo."
+		},
+		"drawing-safe-code": {
+			"title": "Desenhos seguros, a partir de código colado",
+			"text": "Um SVG é desenhado só com os caminhos preenchidos, cada um um bloco dentro dele. Cole o código de qualquer SVG e nada além desses caminhos entra."
+		},
+		"text-with-tags": {
+			"title": "Palavras, valores ou os dois",
+			"text": "Um texto é palavras, valores como o nome ou a data (etiquetas), ou os dois: “participou de” e o título do evento no mesmo texto."
 		}
 	},
 	"scenarios": {
