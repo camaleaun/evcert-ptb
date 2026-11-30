@@ -1,7 +1,7 @@
 ---
 title: "Hooks"
 description: "Filtros e ações para mudar o que o plugin faz."
-translatedFrom: d6d5756f47d0223ce1e7e9778508aa14d7f8b445
+translatedFrom: f0d46e5314064e0b432e755d9200502c5c9cca06
 ---
 
 Os hooks do plugin têm o prefixo `evcert_`. Os que você mais provavelmente usará:
@@ -14,18 +14,17 @@ Os hooks do plugin têm o prefixo `evcert_`. Os que você mais provavelmente usa
 | `evcert_templates_title_actions` | ação | O mesmo para a tela Modelos. |
 | `evcert_settings_group` | filtro | O grupo de configurações do formulário de configurações (para hospedar as configurações em outra tela). |
 | `evcert_signature_chooser` | filtro | `media` (padrão) ou `react`: qual janela escolhe a assinatura. |
-| `evcert_editor_preview_fields` | filtro | As linhas dos **Dados de prévia** do editor: `chave => [ 'label' => …, 'title' => … ]`. |
+| `evcert_editor_preview_fields` | filtro | As linhas dos **Dados de prévia** do editor (`chave => [ 'label' => …, 'title' => … ]`; recebe o ID do modelo). |
 | `evcert_bundle_max_bytes` | filtro | O maior arquivo que a importação lê (padrão: 20 MB ou o limite de envio). |
 
-Os Dados de prévia do editor de modelos mostram Participante, Evento, Local, Carga horária e Detalhes. Função, Signatário e Função do signatário ficam de fora (os valores de exemplo continuam existindo: os textos e o verso do certificado os usam). Para trazê-los de volta:
+Os Dados de prévia do editor de modelos mostram aquilo com que o modelo é preenchido: Participante, Evento, Local e Carga horária e, no modelo do gerador rápido, Participante, Evento, Signatário e Função do signatário (tudo o que o gerador rápido preenche). Função e Detalhes ficam de fora (os valores de exemplo continuam existindo: os textos e o verso do certificado os usam). O filtro recebe o ID do modelo como segundo argumento. Para trazê-los de volta:
 
 ```php
-add_filter( 'evcert_editor_preview_fields', function ( $fields ) {
-	$fields['role']        = array( 'label' => __( 'Função', 'meu-plugin' ) );
-	$fields['signer_name'] = array( 'label' => __( 'Signatário', 'meu-plugin' ) );
-	$fields['signer_role'] = array( 'label' => __( 'Função do signatário', 'meu-plugin' ) );
+add_filter( 'evcert_editor_preview_fields', function ( $fields, $template_id ) {
+	$fields['role']    = array( 'label' => __( 'Função', 'meu-plugin' ) );
+	$fields['details'] = array( 'label' => __( 'Detalhes', 'meu-plugin' ) );
 	return $fields;
-} );
+}, 10, 2 );
 ```
 
 O `title` de um campo é o rótulo do popover quando ele deve dizer mais que a linha (Carga horária / Carga horária (horas)).
