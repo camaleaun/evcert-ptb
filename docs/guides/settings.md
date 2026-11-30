@@ -25,6 +25,6 @@ As abas são as mesmas em todo lugar:
 
 ## A assinatura
 
-**Escolher uma assinatura do certificado** abre a janela de mídia, como o Ícone do site: **Enviar arquivos** ou escolha na **Biblioteca de mídia** (PNG, JPEG, GIF ou WebP, de preferência com fundo transparente e pelo menos 600 por 220 pixels), ou a aba **SVG**: cole o código de um SVG (ou solte um arquivo `.svg` na janela) e ele vira uma lista de caminhos que você pode recolorir e reordenar. Um arquivo SVG nunca é enviado: ele é lido no seu navegador e só os caminhos preenchidos são mantidos. Se você copiou código SVG, um aviso oferece colá-lo.
+**Escolher uma assinatura do certificado** abre a janela de mídia, como o Ícone do site: **Enviar arquivos** ou escolha na **Biblioteca de mídia** (PNG, JPEG, GIF ou WebP, de preferência com fundo transparente e pelo menos 600 por 220 pixels), ou a aba **SVG**: cole o código de um SVG (ou solte um arquivo `.svg` na janela) e ele vira uma lista de caminhos que você pode recolorir e reordenar. Um arquivo SVG nunca é enviado: ele é lido no seu navegador e só os elementos `<path d="…">` preenchidos são mantidos (traços, formas e texto não). Se você copiou código SVG, um aviso oferece colá-lo.
 
 No Standalone, a exportação e a importação das configurações ficam na barra de título da tela. Com o GatherPress ou o CampTix, ficam desativadas.

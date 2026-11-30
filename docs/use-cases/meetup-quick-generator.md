@@ -12,7 +12,7 @@ Um meetup de comunidade que não é sobre WordPress ("JavaScript Night") quer o 
 
 ![O Gerador rápido no admin: cole os nomes, escolha um modelo e baixe.](../../../assets/screenshots/quick-admin.webp)
 
-1. No editor de modelos, parta do **Básico** e faça dele o seu: cores escuras, um logotipo, uma linha de elementos ([Agrupar elementos](../../guides/group-elements/)), um QR code e uma assinatura ([Modelos e o editor](../../guides/templates/)).
+1. No editor de modelos, parta do **Básico** e faça dele o seu: cores escuras, um logotipo, uma linha de blocos ([Agrupar blocos](../../guides/group-blocks/)), um QR code e uma assinatura ([Modelos e o editor](../../guides/templates/)).
 2. Abra **Certificados › Gerador** e escolha **Mudar para o Rápido**.
 3. Em **Modelos**, marque o seu modelo como **Usar no Gerador rápido**; depois preencha o evento e cole os nomes (ou o CSV do Meetup).
 4. Baixe um PDF ou um ZIP com um PDF para cada pessoa.

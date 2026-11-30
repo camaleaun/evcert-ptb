@@ -42,7 +42,7 @@ Esta tabela é feita a partir de `docs/parity.json` no plugin: cada coisa que um
 | Adicionar: Grupo | `events-certificates/update-template` | `evcert/editor-add-group` |  |
 | Adicionar: Imagem | `events-certificates/update-template` | `evcert/editor-add-image` |  |
 | Adicionar: SVG | `events-certificates/update-template` | `evcert/editor-add-svg` |  |
-| Adicionar: Logotipo da comunidade | `events-certificates/update-template` | `evcert/editor-add-logo` |  |
+| Adicionar: Logo | `events-certificates/update-template` | `evcert/editor-add-logo` |  |
 | Adicionar: Data de emissão | `events-certificates/update-template` | `evcert/editor-add-date-of-emission` |  |
 | Adicionar: Assinatura | `events-certificates/update-template` | `evcert/editor-add-signature` |  |
 | Adicionar: Verificação | `events-certificates/update-template` | `evcert/editor-add-verification` |  |
