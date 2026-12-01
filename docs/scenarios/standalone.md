@@ -1,7 +1,7 @@
 ---
 title: "Standalone"
 description: "Meetups, cursos e oficinas sem plugin de eventos: configurar, adicionar pessoas, desenhar, emitir e compartilhar, com os nomes exatos que aparecem na tela."
-translatedFrom: 809cfa3cd945e9335a928cd9af690af0cf87a56f
+translatedFrom: 77c8f42da7ccf3107e2b098ca7a45d5405bbda3f
 ---
 
 O **Standalone** é o plugin sozinho, sem GatherPress nem CampTix. Ele guarda os seus **eventos**, **participantes** e **presenças**, e tem tudo: dois geradores, o editor de modelos e, se você quiser, certificados que qualquer pessoa pode conferir.

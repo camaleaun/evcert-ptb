@@ -1,7 +1,7 @@
 ---
 title: "GatherPress"
 description: "Certificados para eventos do GatherPress: confirmações e check-ins viram participantes, de dentro do GatherPress."
-translatedFrom: 809cfa3cd945e9335a928cd9af690af0cf87a56f
+translatedFrom: 77c8f42da7ccf3107e2b098ca7a45d5405bbda3f
 ---
 
 Com o **GatherPress** ativo, seus eventos são eventos do GatherPress. O plugin lê quem disse que vai e quem fez check-in, e dá um certificado a cada pessoa. Ele só **lê** os dados do GatherPress; nunca os altera. Testado com o GatherPress 0.37.0.

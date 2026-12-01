@@ -1,7 +1,7 @@
 ---
 title: "Emissão pelo próprio participante em um WordCamp"
 description: "A organização marca a presença por dia; cada participante emite o próprio certificado a partir do ingresso."
-translatedFrom: 809cfa3cd945e9335a928cd9af690af0cf87a56f
+translatedFrom: 77c8f42da7ccf3107e2b098ca7a45d5405bbda3f
 ---
 
 ## O cenário

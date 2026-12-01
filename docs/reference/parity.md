@@ -1,7 +1,7 @@
 ---
 title: "O que um agente e a palette podem fazer"
 description: "Cada ação da interface, com a habilidade e o comando da palette que a fazem."
-translatedFrom: 809cfa3cd945e9335a928cd9af690af0cf87a56f
+translatedFrom: 77c8f42da7ccf3107e2b098ca7a45d5405bbda3f
 ---
 
 Esta tabela é feita a partir de `docs/parity.json` no plugin: cada coisa que uma pessoa faz em uma tela, a **habilidade** que um agente de IA usa para ela (veja [Habilidades](../abilities/)) e o **comando** da palette (Cmd/Ctrl + K) que leva a ela. Uma ação sem habilidade diz o porquê.
@@ -51,6 +51,9 @@ Esta tabela é feita a partir de `docs/parity.json` no plugin: cada coisa que um
 | Agrupar e desagrupar elementos | `events-certificates/update-template` | `evcert/editor-group` | group, row, stack ou grid (arrange) |
 | Desagrupar | `events-certificates/update-template` | `evcert/editor-ungroup` |  |
 | Bloquear, desbloquear | `events-certificates/update-template` | `evcert/editor-lock` |  |
+| Renomear um bloco | `events-certificates/update-template` | `evcert/editor-rename` |  |
+| Renomear o modelo | `events-certificates/update-template` | `evcert/editor-rename-template` |  |
+| Adicionar um bloco antes ou depois de outro | `events-certificates/update-template` | `evcert/editor-add-before`, `evcert/editor-add-after` |  |
 | Ocultar, mostrar | `events-certificates/update-template` | `evcert/editor-hide` |  |
 | Alinhar elementos | `events-certificates/update-template` | `evcert/editor-align-left`, `evcert/editor-align-center`, `evcert/editor-align-right`, `evcert/editor-align-top`, `evcert/editor-align-middle`, `evcert/editor-align-bottom` | Seis alinhamentos |
 | Trazer para a frente, enviar para trás | `events-certificates/update-template` | `evcert/editor-front`, `evcert/editor-forward`, `evcert/editor-backward`, `evcert/editor-back` | A ordem da lista é a ordem do design |

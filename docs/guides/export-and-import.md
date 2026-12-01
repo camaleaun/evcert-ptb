@@ -1,7 +1,7 @@
 ---
 title: "Exportar e importar"
 description: "Leve ou guarde modelos, eventos, participantes, certificados e configurações."
-translatedFrom: 809cfa3cd945e9335a928cd9af690af0cf87a56f
+translatedFrom: 77c8f42da7ccf3107e2b098ca7a45d5405bbda3f
 ---
 
 No **Standalone**, os botões **Exportar** e **Importar** ficam ao lado do título das telas Certificados, Eventos, Modelos, Participantes e Configurações. Cada um abre a tela dele com aquela parte marcada.

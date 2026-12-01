@@ -1,7 +1,7 @@
 ---
 title: "Página de declaração"
 description: "Uma página extra que o participante preenche ao emitir: os dias e as palestras a que assistiu."
-translatedFrom: 809cfa3cd945e9335a928cd9af690af0cf87a56f
+translatedFrom: 77c8f42da7ccf3107e2b098ca7a45d5405bbda3f
 ---
 
 A **página de declaração** é uma segunda página da etapa do certificado do participante, em que ele **declara** o que frequentou: os dias e, com a programação do *wc-post-types*, as **palestras** a que assistiu. O certificado então diz exatamente isso.

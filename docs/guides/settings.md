@@ -1,7 +1,7 @@
 ---
 title: "Configurações"
 description: "O que cada configuração faz."
-translatedFrom: 809cfa3cd945e9335a928cd9af690af0cf87a56f
+translatedFrom: 77c8f42da7ccf3107e2b098ca7a45d5405bbda3f
 ---
 
 As configurações são uma única tela **Certificados** com abas, e onde ela fica depende do seu [caso](../../scenarios/standalone/):
