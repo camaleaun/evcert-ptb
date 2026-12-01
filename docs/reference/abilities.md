@@ -1,7 +1,7 @@
 ---
 title: "Habilidades"
 description: "As ações da Abilities API do WordPress que o plugin registra."
-translatedFrom: f7862ec7806c9f3b9d6c3610f1a8ab74d5cef794
+translatedFrom: 809cfa3cd945e9335a928cd9af690af0cf87a56f
 ---
 
 O plugin registra **habilidades** (a Abilities API do WordPress), para que ferramentas e agentes possam trabalhar com eventos e certificados. Elas exigem a capacidade de gerenciamento.

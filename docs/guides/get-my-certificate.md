@@ -1,7 +1,7 @@
 ---
 title: "Obter meu certificado"
 description: "Deixe os participantes obterem o próprio certificado com o e-mail."
-translatedFrom: f7862ec7806c9f3b9d6c3610f1a8ab74d5cef794
+translatedFrom: 809cfa3cd945e9335a928cd9af690af0cf87a56f
 ---
 
 Com o **autoatendimento** ativo, um participante pode pedir o certificado dele em uma página do seu site: digita o e-mail com que se inscreveu e recebe um link para ele. Só quem foi marcado como presente recebe um, e o link funciona só para aquele e-mail.

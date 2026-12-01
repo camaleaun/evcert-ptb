@@ -1,7 +1,7 @@
 ---
 title: "Trabalhar com agentes de IA"
 description: "Deixe um agente de IA ler, criar e conferir modelos de certificado e emitir certificados, pela Abilities API do WordPress e pelo MCP."
-translatedFrom: f7862ec7806c9f3b9d6c3610f1a8ab74d5cef794
+translatedFrom: 809cfa3cd945e9335a928cd9af690af0cf87a56f
 ---
 
 Tudo de que um agente precisa para **trabalhar com modelos** é uma **habilidade** do plugin, então um assistente pode ler um modelo, criar um a partir de um design, conferi-lo e ver o resultado. As habilidades ficam no namespace `events-certificates/` e exigem a capacidade de gerenciamento; a lista completa está em [Habilidades](../../reference/abilities/).

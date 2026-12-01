@@ -1,7 +1,7 @@
 ---
 title: "Documentos de identificação"
 description: "Peça o CPF (Brasil) ou um passaporte na página de declaração, guardado como uma senha."
-translatedFrom: f7862ec7806c9f3b9d6c3610f1a8ab74d5cef794
+translatedFrom: 809cfa3cd945e9335a928cd9af690af0cf87a56f
 ---
 
 Na [página de declaração](../declaration-page/) você pode pedir ao participante um **documento de identificação**. É um costume de alguns países, como o **CPF do Brasil**, e fica desativado até você escolher um país em **Configurações**, em **Recursos**.

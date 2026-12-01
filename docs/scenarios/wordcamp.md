@@ -1,7 +1,7 @@
 ---
 title: "WordCamp.org (CampTix)"
 description: "Certificados para um WordCamp no CampTix: a organização marca a presença por dia e cada participante emite o próprio certificado a partir do ingresso."
-translatedFrom: f7862ec7806c9f3b9d6c3610f1a8ab74d5cef794
+translatedFrom: 809cfa3cd945e9335a928cd9af690af0cf87a56f
 ---
 
 Com o **CampTix** ativo, como o WordCamp.org o executa, **cada participante emite o próprio certificado** a partir do e-mail do ingresso. A organização só marca quem esteve presente. O CampTix não está no diretório de plugins do WordPress.org; a programação (as palestras) vem do plugin *wc-post-types*.

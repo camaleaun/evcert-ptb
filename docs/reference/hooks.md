@@ -1,7 +1,7 @@
 ---
 title: "Hooks"
 description: "Filtros e ações para mudar o que o plugin faz."
-translatedFrom: f7862ec7806c9f3b9d6c3610f1a8ab74d5cef794
+translatedFrom: 809cfa3cd945e9335a928cd9af690af0cf87a56f
 ---
 
 Os hooks do plugin têm o prefixo `evcert_`. Os que você mais provavelmente usará:
@@ -15,6 +15,7 @@ Os hooks do plugin têm o prefixo `evcert_`. Os que você mais provavelmente usa
 | `evcert_settings_group` | filtro | O grupo de configurações do formulário de configurações (para hospedar as configurações em outra tela). |
 | `evcert_signature_chooser` | filtro | `media` (padrão) ou `react`: qual janela escolhe a assinatura. |
 | `evcert_editor_preview_fields` | filtro | As linhas dos **Dados de prévia** do editor (`chave => [ 'label' => …, 'title' => … ]`; recebe o ID do modelo). |
+| `evcert_editor_grid` | filtro | Se o editor de modelos oferece **Grade** como layout (o seletor de variações, o menu Opções). Desligado por padrão; a opção `evcert_editor_grid` é o sinalizador de onde o filtro parte. Um design que já tem uma grade continua funcionando e aparecendo. |
 | `evcert_bundle_max_bytes` | filtro | O maior arquivo que a importação lê (padrão: 20 MB ou o limite de envio). |
 
 Os Dados de prévia do editor de modelos mostram aquilo com que o modelo é preenchido: Participante, Evento, Local e Carga horária e, no modelo do gerador rápido, Participante, Evento, Signatário e Função do signatário (tudo o que o gerador rápido preenche). Função e Detalhes ficam de fora (os valores de exemplo continuam existindo: os textos e o verso do certificado os usam). O filtro recebe o ID do modelo como segundo argumento. Para trazê-los de volta:
