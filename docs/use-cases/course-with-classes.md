@@ -1,7 +1,7 @@
 ---
 title: "Um curso com aulas"
 description: "Registre cada aula como um evento, adicione os alunos e o instrutor com seus papéis e emita um certificado por pessoa."
-translatedFrom: 77c8f42da7ccf3107e2b098ca7a45d5405bbda3f
+translatedFrom: 6db40a8a0fb74ab9d9954cfa9327821899855aa1
 ---
 
 ## O cenário

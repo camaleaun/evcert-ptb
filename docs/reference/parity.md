@@ -1,7 +1,7 @@
 ---
 title: "O que um agente e a palette podem fazer"
 description: "Cada ação da interface, com a habilidade e o comando da palette que a fazem."
-translatedFrom: 77c8f42da7ccf3107e2b098ca7a45d5405bbda3f
+translatedFrom: 6db40a8a0fb74ab9d9954cfa9327821899855aa1
 ---
 
 Esta tabela é feita a partir de `docs/parity.json` no plugin: cada coisa que uma pessoa faz em uma tela, a **habilidade** que um agente de IA usa para ela (veja [Habilidades](../abilities/)) e o **comando** da palette (Cmd/Ctrl + K) que leva a ela. Uma ação sem habilidade diz o porquê.

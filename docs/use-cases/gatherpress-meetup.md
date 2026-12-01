@@ -1,7 +1,7 @@
 ---
 title: "Um meetup do GatherPress"
 description: "Da confirmação e do check-in a um certificado para cada pessoa, sem digitar um nome."
-translatedFrom: 77c8f42da7ccf3107e2b098ca7a45d5405bbda3f
+translatedFrom: 6db40a8a0fb74ab9d9954cfa9327821899855aa1
 ---
 
 ## O cenário

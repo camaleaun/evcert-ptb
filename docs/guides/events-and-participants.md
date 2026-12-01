@@ -1,7 +1,7 @@
 ---
 title: "Eventos e participantes"
 description: "Adicione eventos, traga pessoas, marque presença e use a Lixeira."
-translatedFrom: 77c8f42da7ccf3107e2b098ca7a45d5405bbda3f
+translatedFrom: 6db40a8a0fb74ab9d9954cfa9327821899855aa1
 ---
 
 ## Eventos

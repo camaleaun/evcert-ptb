@@ -1,7 +1,7 @@
 ---
 title: "Um meetup de WordPress com uma página pública"
 description: "Os participantes digitam o nome em uma página do seu site e baixam o próprio certificado, no navegador."
-translatedFrom: 77c8f42da7ccf3107e2b098ca7a45d5405bbda3f
+translatedFrom: 6db40a8a0fb74ab9d9954cfa9327821899855aa1
 ---
 
 ## O cenário

@@ -1,7 +1,7 @@
 ---
 title: "Modelos para baixar"
 description: "Quatro modelos de certificado prontos para baixar e importar: Básico, Meetup WordPress, WordCamp Brasil 2026 e WordPress Campus Connect, com um PDF e imagens de cada um."
-translatedFrom: 77c8f42da7ccf3107e2b098ca7a45d5405bbda3f
+translatedFrom: 6db40a8a0fb74ab9d9954cfa9327821899855aa1
 ---
 
 Quatro modelos feitos com o editor e exportados pelo plugin, prontos para importar. O **arquivo do modelo** (`.html`) é um arquivo de blocos (veja [Arquivos de modelo e blocos](../template-files/)): o mesmo arquivo que a **Exportação** do editor escreve. O PDF e as imagens mostram como cada um é desenhado, com os dados de prévia. A imagem aparece no melhor formato que o navegador sabe ler (AVIF, depois WebP, depois PNG).

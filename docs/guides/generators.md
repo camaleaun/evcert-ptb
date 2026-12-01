@@ -1,7 +1,7 @@
 ---
 title: "Os geradores"
 description: "O Gerador para os seus eventos e o Gerador rápido para uma lista de nomes."
-translatedFrom: 77c8f42da7ccf3107e2b098ca7a45d5405bbda3f
+translatedFrom: 6db40a8a0fb74ab9d9954cfa9327821899855aa1
 ---
 
 ## Gerador

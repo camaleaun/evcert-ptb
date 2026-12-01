@@ -1,7 +1,7 @@
 ---
 title: "Um meetup geral com o Gerador rápido"
 description: "Cole os nomes no admin, escolha um modelo com o seu visual e baixe. Nada é guardado."
-translatedFrom: 77c8f42da7ccf3107e2b098ca7a45d5405bbda3f
+translatedFrom: 6db40a8a0fb74ab9d9954cfa9327821899855aa1
 ---
 
 ## O cenário
