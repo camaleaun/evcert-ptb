@@ -1,7 +1,7 @@
 ---
 title: "Ambos juntos"
 description: "O que muda quando o GatherPress e o CampTix estão ativos no mesmo site."
-translatedFrom: 6db40a8a0fb74ab9d9954cfa9327821899855aa1
+translatedFrom: 18856eb0d46fc5845e16ddb2bfa44d9ac7958f2c
 ---
 
 Quando o **GatherPress e o CampTix** estão ativos juntos, o plugin tem o **próprio menu Certificados de nível superior** e a própria tela de **Configurações** (nenhum dos dois plugins a hospeda).

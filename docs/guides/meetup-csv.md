@@ -1,7 +1,7 @@
 ---
 title: "Traga uma lista do Meetup"
 description: "Traga para um evento a lista de participantes do Meetup.com, ou de qualquer planilha."
-translatedFrom: 6db40a8a0fb74ab9d9954cfa9327821899855aa1
+translatedFrom: 18856eb0d46fc5845e16ddb2bfa44d9ac7958f2c
 ---
 
 ## Do Meetup.com

@@ -1,7 +1,7 @@
 ---
 title: "Linha de comando"
 description: "Comandos do WP-CLI para refazer o que o plugin cria uma vez."
-translatedFrom: 6db40a8a0fb74ab9d9954cfa9327821899855aa1
+translatedFrom: 18856eb0d46fc5845e16ddb2bfa44d9ac7958f2c
 ---
 
 Os comandos rodam como administrador: adicione `--user=<login>`. Em uma rede, rode-os uma vez para cada site (`--url=<site>`).
