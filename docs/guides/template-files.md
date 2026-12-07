@@ -1,7 +1,7 @@
 ---
 title: "Arquivos de modelo e blocos"
 description: "Um modelo é feito de blocos: como é o arquivo de um modelo e como exportar, importar e limpar um."
-translatedFrom: 18856eb0d46fc5845e16ddb2bfa44d9ac7958f2c
+translatedFrom: ee6d6950706da34652d7a65051d6367bf7328007
 ---
 
 Um **modelo** é guardado como **blocos**, do jeito que o WordPress guarda uma página: um bloco para o certificado e, dentro dele, um bloco para cada retângulo, elipse, linha, forma, imagem, texto, QR code e parte de verificação. O que você vê na tela são esses blocos, e o painel **Lista** é a própria Visão de lista do editor de blocos.
@@ -22,13 +22,13 @@ As telas **Exportar** de Certificados, Eventos e das demais também escrevem cad
 ## Como é o arquivo
 
 ```html
-<!-- wp:events-certificates/certificate {"page":{"width":"297mm","height":"210mm","backgroundColor":"$background","safe":"10mm"}} -->
-	<!-- wp:events-certificates/certificate-rect {"inline":{"start":"0px","width":"841px"},"block":{"start":"0px","height":"40px"},"style":{"color":{"background":"var:preset|color|primary"}}} /-->
-	<!-- wp:events-certificates/certificate-text {"inline":{"start":"40px","width":"300px"},"block":{"start":"80px","height":"30px"},"text":"Dear [[name]], **welcome**","fontFamily":"inter","style":{"typography":{"align":{"text":"center"},"fontSize":"13px"},"color":{"text":"var:preset|color|text"}}} /-->
-	<!-- wp:events-certificates/certificate-svg {"metadata":{"name":"Seal"},"inline":{"start":"600px","width":"120px"},"block":{"start":"480px","height":"44px"},"viewBox":"0 0 120 44"} -->
+<!-- wp:evcert/certificate {"page":{"width":"297mm","height":"210mm","backgroundColor":"$background","safe":"10mm"}} -->
+	<!-- wp:evcert/certificate-rect {"inline":{"start":"0px","width":"841px"},"block":{"start":"0px","height":"40px"},"style":{"color":{"background":"var:preset|color|primary"}}} /-->
+	<!-- wp:evcert/certificate-text {"inline":{"start":"40px","width":"300px"},"block":{"start":"80px","height":"30px"},"text":"Dear [[name]], **welcome**","fontFamily":"inter","style":{"typography":{"align":{"text":"center"},"fontSize":"13px"},"color":{"text":"var:preset|color|text"}}} /-->
+	<!-- wp:evcert/certificate-svg {"metadata":{"name":"Seal"},"inline":{"start":"600px","width":"120px"},"block":{"start":"480px","height":"44px"},"viewBox":"0 0 120 44"} -->
 		<!-- wp:draw/svg-path {"d":"M0 0L10 10Z","fill":"var:preset|color|text"} /-->
-	<!-- /wp:events-certificates/certificate-svg -->
-<!-- /wp:events-certificates/certificate -->
+	<!-- /wp:evcert/certificate-svg -->
+<!-- /wp:evcert/certificate -->
 ```
 
 - Um bloco diz o lugar, o tamanho e a âncora dele em dois objetos, `inline` e `block` (`start`, a borda inicial a partir do início da página, da margem segura ou do grupo, `width` ou `height`, e `mode`: `start`, `center`, `end` ou `inset`, só um rótulo de como um editor mostra o deslocamento; um `inset` é a mesma distância das duas bordas, o `start` dele é essa distância e o tamanho dele é `calc(100% - o dobro dela)`; um bloco que preenche é `100%`), e `reference` (`safe`, `parent`; `page` é o padrão). **O que é o padrão não é escrito**: um texto de 16px, altura de linha 1,5, peso 400 e fonte serifada (um texto sem `fontFamily`) não diz nenhum deles, nem um bloco diz `mode` start, uma distância de 0px ou `reference` page. As pontas de uma linha são `inline1`, `block1`, `inline2` e `block2`. `verticalAlign` (`center` ou `bottom`; topo é o padrão) é `style.typography.align.vertical`, ao lado de `style.typography.align.text`.
@@ -44,7 +44,7 @@ A leitura, a escrita e a limpeza desses blocos são a biblioteca [`camaleaun/dra
 
 ## Um modelo com suas imagens e fontes
 
-O arquivo `.html` leva o nome de uma fonte e o endereço de uma imagem, não os arquivos. Quando o modelo salvo usa imagens da Biblioteca de mídia ou fontes instaladas no WordPress, o menu Opções do editor (e a palette de comandos) também oferece **Exportar com seus arquivos (.zip)**: o ZIP tem o modelo, as imagens e as fontes dele. Importar o ZIP (Certificados › Importar, ou `events-certificates/import-template` com o `zip`) traz as imagens para a Biblioteca de mídia e as fontes para a Biblioteca de Fontes. Uma família de fontes que o site não tem nunca é baixada por você: a importação diz quais faltam, e o certificado é desenhado com a Sem serifa ou a Com serifa até você instalá-las na Biblioteca de Fontes.
+O arquivo `.html` leva o nome de uma fonte e o endereço de uma imagem, não os arquivos. Quando o modelo salvo usa imagens da Biblioteca de mídia ou fontes instaladas no WordPress, o menu Opções do editor (e a palette de comandos) também oferece **Exportar com seus arquivos (.zip)**: o ZIP tem o modelo, as imagens e as fontes dele. Importar o ZIP (Certificados › Importar, ou `evcert/import-template` com o `zip`) traz as imagens para a Biblioteca de mídia e as fontes para a Biblioteca de Fontes. Uma família de fontes que o site não tem nunca é baixada por você: a importação diz quais faltam, e o certificado é desenhado com a Sem serifa ou a Com serifa até você instalá-las na Biblioteca de Fontes.
 
 ## O mesmo na palette de comandos
 

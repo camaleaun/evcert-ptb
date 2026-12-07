@@ -1,7 +1,7 @@
 ---
 title: "Agrupar blocos"
 description: "Guarde blocos em uma caixa que os coloca em uma linha, uma pilha ou uma grade, no editor de modelos."
-translatedFrom: 18856eb0d46fc5845e16ddb2bfa44d9ac7958f2c
+translatedFrom: ee6d6950706da34652d7a65051d6367bf7328007
 ---
 
 Um **grupo** é uma caixa que guarda outros blocos e decide onde eles ficam, como o bloco Grupo do WordPress com as variações Linha, Pilha e Grade. É útil quando algumas coisas andam juntas (um logotipo e um nome, três colunas de assinaturas): mova ou redimensione o grupo e o que está dentro acompanha.

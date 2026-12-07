@@ -1,16 +1,16 @@
 ---
 title: "Trabalhar com agentes de IA"
 description: "Deixe um agente de IA ler, criar e conferir modelos de certificado e emitir certificados, pela Abilities API do WordPress e pelo MCP."
-translatedFrom: 18856eb0d46fc5845e16ddb2bfa44d9ac7958f2c
+translatedFrom: ee6d6950706da34652d7a65051d6367bf7328007
 ---
 
-Tudo de que um agente precisa para **trabalhar com modelos** é uma **habilidade** do plugin, então um assistente pode ler um modelo, criar um a partir de um design, conferi-lo e ver o resultado. As habilidades ficam no namespace `events-certificates/` e exigem a capacidade de gerenciamento; a lista completa está em [Habilidades](../../reference/abilities/).
+Tudo de que um agente precisa para **trabalhar com modelos** é uma **habilidade** do plugin, então um assistente pode ler um modelo, criar um a partir de um design, conferi-lo e ver o resultado. As habilidades ficam no namespace `evcert/` e exigem a capacidade de gerenciamento; a lista completa está em [Habilidades](../../reference/abilities/).
 
 Para usá-las a partir de um assistente (Claude, ChatGPT, Cursor…), exponha-as com o [MCP Adapter](https://github.com/WordPress/mcp-adapter) do WordPress: toda habilidade do plugin é marcada como pública para o MCP. O assistente trabalha como alguém que gerencia o plugin.
 
 ## O ciclo para fazer um modelo
 
-Um modelo é **markup de blocos**, do jeito que o WordPress guarda uma página: comentários HTML (`<!-- wp:events-certificates/certificate-text {…} /-->`) com os atributos de cada bloco. É o que o plugin guarda e o que a **Exportação** escreve, e é a única forma que as habilidades leem e escrevem.
+Um modelo é **markup de blocos**, do jeito que o WordPress guarda uma página: comentários HTML (`<!-- wp:evcert/certificate-text {…} /-->`) com os atributos de cada bloco. É o que o plugin guarda e o que a **Exportação** escreve, e é a única forma que as habilidades leem e escrevem.
 
 1. **`get-design-schema`**: como um design é escrito (o bloco raiz, o bloco de cada elemento, as regras e um exemplo que é um design em si), as chaves de campo que um texto pode usar (`[[name]]`, `[[event]]`…), as fontes, os papéis, os idiomas do site e os limites.
 2. **`create-template`**, ou **`import-template`**: cria um modelo, a partir do Básico, de um em branco, como cópia, ou a partir do markup que o agente traz. O markup é **limpo** como o salvar do editor faz: o que não é permitido (um bloco que não é nosso, um atributo que um bloco não tem, uma imagem fora dos envios, um caminho que não é preenchido) é descartado, e a resposta diz o quê e onde.

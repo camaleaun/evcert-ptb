@@ -1,7 +1,7 @@
 ---
 title: "Seu primeiro certificado"
 description: "De um evento novo a um PDF em poucos minutos."
-translatedFrom: 18856eb0d46fc5845e16ddb2bfa44d9ac7958f2c
+translatedFrom: ee6d6950706da34652d7a65051d6367bf7328007
 ---
 
 Este é o caminho no **Standalone**. No GatherPress ou no CampTix as pessoas vêm deles: veja [GatherPress](../../scenarios/gatherpress/) e [WordCamp.org](../../scenarios/wordcamp/).

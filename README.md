@@ -1,6 +1,6 @@
-# Events Certificates: tradução para o português do Brasil
+# Evcert: tradução para o português do Brasil
 
-Tradução do site de [camaleaun/events-certificates](https://github.com/camaleaun/events-certificates). O texto em português nunca fica no repositório do plugin: o site baixa este repositório na hora de gerar.
+Tradução do site de [wpbrasil/evcert](https://github.com/wpbrasil/evcert). O texto em português nunca fica no repositório do plugin: o site baixa este repositório na hora de gerar.
 
 - `strings.json`: as páginas do site (funcionalidades e cenários), pelas mesmas chaves do inglês. Lista de itens mistura por posição, mas aqui tudo é por chave.
 - `docs/`: as páginas da documentação, nos mesmos caminhos do inglês, com `translatedFrom: <commit>` no cabeçalho.

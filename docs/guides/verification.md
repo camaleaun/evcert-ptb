@@ -1,7 +1,7 @@
 ---
 title: "Verificação"
 description: "Códigos, QR codes e a página de conferência."
-translatedFrom: 18856eb0d46fc5845e16ddb2bfa44d9ac7958f2c
+translatedFrom: ee6d6950706da34652d7a65051d6367bf7328007
 ---
 
 Quando a **Verificação** está ativa (Configurações › Recursos), cada certificado leva um **código**, como `2611-ABCD-EFGH-JKLM`, e um QR code. Qualquer pessoa pode digitar o código na página de conferência, ou ler o QR, e vê se ele está registrado.

@@ -1,6 +1,6 @@
 {
 	"language": "Português (Brasil)",
-	"translatedFrom": "18856eb0d46fc5845e16ddb2bfa44d9ac7958f2c",
+	"translatedFrom": "ee6d6950706da34652d7a65051d6367bf7328007",
 	"features": {
 		"generator-events": {
 			"title": "O Gerador, com os seus eventos",
@@ -119,7 +119,7 @@
 			"audience": "Meetups, cursos e oficinas sem plugin de eventos.",
 			"hero": {
 				"title": "Cole os nomes. Baixe os certificados.",
-				"lead": "O Events Certificates guarda os seus eventos, pessoas e presenças por conta própria: nenhum outro plugin é necessário. Traga uma exportação do Meetup ou digite os nomes, marque quem veio e entregue um PDF para cada um.",
+				"lead": "O Evcert guarda os seus eventos, pessoas e presenças por conta própria: nenhum outro plugin é necessário. Traga uma exportação do Meetup ou digite os nomes, marque quem veio e entregue um PDF para cada um.",
 				"primary": "Experimente o Standalone no navegador",
 				"note": "WordPress 7.1 ou superior."
 			},
@@ -153,7 +153,7 @@
 			"audience": "Comunidades que organizam os eventos com o GatherPress.",
 			"hero": {
 				"title": "Quem confirmou e fez check-in recebe um certificado.",
-				"lead": "Os seus eventos do GatherPress já sabem quem disse sim e quem apareceu. O Events Certificates lê isso e entrega um certificado a cada pessoa, de dentro do GatherPress.",
+				"lead": "Os seus eventos do GatherPress já sabem quem disse sim e quem apareceu. O Evcert lê isso e entrega um certificado a cada pessoa, de dentro do GatherPress.",
 				"primary": "Experimente com o GatherPress no navegador",
 				"note": "Testado com o GatherPress 0.37.0."
 			},
@@ -257,7 +257,7 @@
 			"Use cases": "Casos de uso",
 			"Reference": "Referência"
 		},
-		"docsIntro": "Guias e referência do Events Certificates: eventos, geradores, modelos, verificação, exportação e importação.",
+		"docsIntro": "Guias e referência do Evcert: eventos, geradores, modelos, verificação, exportação e importação.",
 		"notTranslated": "Esta página ainda não foi traduzida: ela é mostrada em inglês.",
 		"outdated": "Esta tradução pode estar desatualizada: a página em inglês mudou depois de ela ser escrita.",
 		"translateIt": "Traduzir esta página",
@@ -270,7 +270,7 @@
 	"hub": {
 		"hero": {
 			"title": "Todo participante recebe o seu certificado. Você fica com a sua noite.",
-			"lead": "O Events Certificates transforma a lista de quem veio em um PDF para cada pessoa, dentro do WordPress: a partir da sua própria lista, do GatherPress ou de um ingresso de WordCamp.",
+			"lead": "O Evcert transforma a lista de quem veio em um PDF para cada pessoa, dentro do WordPress: a partir da sua própria lista, do GatherPress ou de um ingresso de WordCamp.",
 			"primary": "Experimente no navegador",
 			"secondary": "Ler a documentação",
 			"tertiary": "Baixar no GitHub"
